@@ -47,11 +47,11 @@ const { frontmatter } = Astro.props;
           <Text text={frontmatter.telephone} icon="fa-phone" />
           <hr>
 
-          <Subtitle text="Skills" icon="fa-asterisk" />
+          <Subtitle text="Habilidades" icon="fa-asterisk" />
           <Skills lists={frontmatter.skills}/>
           <br>
 
-          <Subtitle text="Languages" icon="fa-globe" />
+          <Subtitle text="Idiomas" icon="fa-globe" />
           <Languages lists={frontmatter.languages}/>
           <br>
         </div>
@@ -64,12 +64,12 @@ const { frontmatter } = Astro.props;
     <div class="w3-twothird">
     
       <div class="w3-container w3-card w3-white w3-margin-bottom">
-        <Title text="Work Experience" icon="fa-suitcase" />
+        <Title text="Experiência" icon="fa-suitcase" />
         <Experience lists={frontmatter.experiences}/>
       </div>
 
       <div class="w3-container w3-card w3-white">
-        <Title text="Education" icon="fa-certificate" />
+        <Title text="Formação acadêmica" icon="fa-certificate" />
         <Education lists={frontmatter.educations}/>
       </div>
 
@@ -84,7 +84,7 @@ const { frontmatter } = Astro.props;
 
 <footer class="w3-container w3-teal w3-center w3-margin-top">
   <Social lists={frontmatter.social}/>
-  <p>Powered by <a href="https://github.com/dofbi/astro-cv-theme" target="_blank">dofbi</a></p>
+  <p>Feito por <a href="https://estevamsouza.com.br" target="_blank">Estevam</a></p>
 </footer>
 
 </body>
